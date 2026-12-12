@@ -1,5 +1,7 @@
 # Miguel Dovale
 
+[PyPI](https://pypi.org/user/mdovale/) · [LinkedIn](https://www.linkedin.com/in/miguel-dovale) · [migueldovale.com](https://www.migueldovale.com/)
+
 Index of personal projects.
 
 ### 🔬 Precision measurement
