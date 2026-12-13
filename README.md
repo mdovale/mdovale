@@ -1,6 +1,6 @@
 # Miguel Dovale
 
-Precision measurement and laser interferometry at the University of Arizona. I write software for spectral analysis, deep-frequency-modulation interferometry, and feedback control.
+I write scientific software for digital signal processing, data analysis, and for modeling physics, optics, signals and sensors. Currently at Raytheon in Tucson, AZ. Previously at the University of Arizona (Tucson, AZ), the Max Planck Institute for Gravitational Physics (Hannover, Germany), the University of Birmingham (Birmingham, UK), and the National Physical Laboratory (London, UK).
 
 [ORCID](https://orcid.org/0000-0002-6300-5226) · [PyPI](https://pypi.org/user/mdovale/) · [LinkedIn](https://www.linkedin.com/in/miguel-dovale)
 
