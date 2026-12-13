@@ -51,6 +51,8 @@ Photography: [migueldovale.com](https://www.migueldovale.com/)
 
 ## Papers
 
+- *The SpecKit python package: A toolkit for dynamic-resolution spectral analysis*. Manuscript in preparation. [GitHub](https://github.com/mdovale/paper-2026-speckit)
+- *Hexagon-2: A qualification testbed for the LISA phase-metrology flight hardware*. [GitHub](https://github.com/mdovale/paper-2026-lisa-hexagon-2) [DOI](https://doi.org/10.1103/285h-jw21)
 - *The DeepFMKit Python package: A toolbox for simulating and analyzing deep frequency modulation interferometers*. [GitHub](https://github.com/mdovale/paper-2025-deepfmkit) [DOI](https://doi.org/10.1016/j.cpc.2025.109934) [arXiv](https://arxiv.org/abs/2508.11195)
 - *Fundamental limitations of absolute ranging via deep frequency modulation interferometry*. [GitHub](https://github.com/mdovale/paper-2025-limits-absolute-ranging-dfmi) [DOI](https://doi.org/10.1103/ws8k-sd58) [arXiv](https://arxiv.org/abs/2507.23183)
 - *Complete Catalog of Laser Locking Configurations for LISA*. [GitHub](https://github.com/mdovale/paper-2025-lisa-laser-locking-catalog) [DOI](https://doi.org/10.1103/4xbx-4dz4) [arXiv](https://arxiv.org/abs/2505.22406)
