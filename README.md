@@ -4,13 +4,13 @@ I write scientific software for digital signal processing, data analysis, and fo
 
 [ORCID](https://orcid.org/0000-0002-6300-5226) · [PyPI](https://pypi.org/user/mdovale/) · [LinkedIn](https://www.linkedin.com/in/miguel-dovale)
 
-[DeepFMKit](https://github.com/mdovale/DeepFMKit) is described in [*Computer Physics Communications* **319**, 109934 (2026)](https://doi.org/10.1016/j.cpc.2025.109934).
+[SpecKit](https://github.com/mdovale/SpecKit) estimates spectra on a logarithmic frequency axis, with an analytic error and an empirical error on every bin. [Documentation](https://mdovale.github.io/SpecKit/).
 
 ```bash
 pip install speckit
 ```
 
-[SpecKit](https://github.com/mdovale/SpecKit) estimates spectra on a logarithmic frequency axis, with an analytic error and an empirical error on every bin. [Documentation](https://mdovale.github.io/SpecKit/).
+[DeepFMKit](https://github.com/mdovale/DeepFMKit) is described in [*Computer Physics Communications* **319**, 109934 (2026)](https://doi.org/10.1016/j.cpc.2025.109934).
 
 ## Projects
 
