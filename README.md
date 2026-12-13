@@ -1,8 +1,18 @@
 # Miguel Dovale
 
-[PyPI](https://pypi.org/user/mdovale/) · [LinkedIn](https://www.linkedin.com/in/miguel-dovale) · [migueldovale.com](https://www.migueldovale.com/)
+Precision measurement and laser interferometry at the University of Arizona. I write software for spectral analysis, deep-frequency-modulation interferometry, and feedback control.
 
-Index of personal projects.
+[ORCID](https://orcid.org/0000-0002-6300-5226) · [PyPI](https://pypi.org/user/mdovale/) · [LinkedIn](https://www.linkedin.com/in/miguel-dovale)
+
+[DeepFMKit](https://github.com/mdovale/DeepFMKit) is described in [*Computer Physics Communications* **319**, 109934 (2026)](https://doi.org/10.1016/j.cpc.2025.109934).
+
+```bash
+pip install speckit
+```
+
+[SpecKit](https://github.com/mdovale/SpecKit) estimates spectra on a logarithmic frequency axis, with an analytic error and an empirical error on every bin. [Documentation](https://mdovale.github.io/SpecKit/).
+
+## Projects
 
 ### 🔬 Precision measurement
 
@@ -36,3 +46,5 @@ Index of personal projects.
 - [mdovale/vhdl_manual_site](https://github.com/mdovale/vhdl_manual_site): VHDL Manual official site
 - [mdovale/lasso-web](https://github.com/mdovale/lasso-web)
 - [mdovale/mikedovale.com](https://github.com/mdovale/mikedovale.com): Little personal website project mikedovale.com
+
+Photography: [migueldovale.com](https://www.migueldovale.com/)
