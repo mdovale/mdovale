@@ -1,6 +1,17 @@
 # Miguel Dovale
 
-I write scientific software for digital signal processing, data analysis, and for modeling physics, optics, signals and sensors. Currently at Raytheon in Tucson, AZ. Previously at the University of Arizona (Tucson, AZ), the Max Planck Institute for Gravitational Physics (Hannover, Germany), the University of Birmingham (Birmingham, UK), and the National Physical Laboratory (London, UK).
+### Experimental physicist turned simulation engineer
+
+I write scientific software for modeling physics, optics, signals, and sensors.
+
+Currently at **Raytheon**. Previously:
+
+- **University of Arizona**, Tucson, USA
+- **Max Planck Institute for Gravitational Physics**, Hannover, Germany
+- **University of Birmingham**, Birmingham, UK
+- **National Physical Laboratory**, London, UK
+
+Most of my code lives behind closed doors. Here you'll find my personal projects.
 
 [ORCID](https://orcid.org/0000-0002-6300-5226) · [PyPI](https://pypi.org/user/mdovale/) · [LinkedIn](https://www.linkedin.com/in/miguel-dovale)
 
