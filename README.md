@@ -4,7 +4,7 @@
 
 I write scientific software for modeling physics, optics, signals, and sensors.
 
-Currently at **Raytheon**. Previously:
+Currently in industry. Previously:
 
 - **University of Arizona**, Tucson, USA
 - **Max Planck Institute for Gravitational Physics**, Hannover, Germany
