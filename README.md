@@ -28,12 +28,16 @@ pip install speckit
 ### 🔬 Precision measurement
 
 - [mdovale/SpecKit](https://github.com/mdovale/SpecKit): A Python toolkit for dynamic-resolution spectral analysis
-- [mdovale/Glass](https://github.com/mdovale/Glass): Differentiable, GPU-native optical simulation engine and lens optimizer
 - [mdovale/DeepFMKit](https://github.com/mdovale/DeepFMKit): A Python toolbox for simulating and analyzing Deep Frequency Modulation Interferometers
 - [mdovale/RingDownAnalysis](https://github.com/mdovale/RingDownAnalysis): Frequency and quality factor estimation of exponentially decaying sinusoids
 - [mdovale/synctools](https://github.com/mdovale/synctools): Python tools for synchronization of multi-channel data streams via null combinations
 - [mdovale/LoopKit](https://github.com/mdovale/LoopKit): A Python library for modeling, analyzing, and simulating feedback control loops
 - [mdovale/pysrim](https://github.com/mdovale/pysrim): Lite version of pysrim with a few extensions
+
+### ⚛️ Computation
+
+- [mdovale/Sagitta](https://github.com/mdovale/Sagitta): Differentiable, GPU-native optical simulation engine and lens optimizer
+- [mdovale/metal-path-tracer](https://github.com/mdovale/metal-path-tracer): A Metal path tracer for Apple Silicon
 
 ### 🎛️ Instrumentation
 
