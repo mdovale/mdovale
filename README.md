@@ -34,7 +34,7 @@ pip install speckit
 - [mdovale/LoopKit](https://github.com/mdovale/LoopKit): A Python library for modeling, analyzing, and simulating feedback control loops
 - [mdovale/pysrim](https://github.com/mdovale/pysrim): Lite version of pysrim with a few extensions
 
-### ⚛️ Computation
+### ⚙️ Computation
 
 - [mdovale/Sagitta](https://github.com/mdovale/Sagitta): Differentiable, GPU-native optical simulation engine and lens optimizer
 - [mdovale/metal-path-tracer](https://github.com/mdovale/metal-path-tracer): A Metal path tracer for Apple Silicon
