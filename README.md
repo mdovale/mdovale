@@ -1,6 +1,6 @@
 # Miguel Dovale
 
-### Experimental physicist turned simulation engineer
+### Experimental physicist turned modeling & simulation engineer
 
 I write scientific software for modeling physics, optics, signals, and sensors.
 
