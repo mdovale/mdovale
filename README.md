@@ -15,7 +15,7 @@ Most of my code lives behind closed doors. Here you'll find my personal projects
 
 [ORCID](https://orcid.org/0000-0002-6300-5226) · [PyPI](https://pypi.org/user/mdovale/) · [LinkedIn](https://www.linkedin.com/in/miguel-dovale)
 
-[SpecKit](https://github.com/mdovale/SpecKit) estimates spectra on a logarithmic frequency axis, with an analytic error and an empirical error on every bin. [Documentation](https://mdovale.github.io/SpecKit/).
+[SpecKit](https://github.com/mdovale/SpecKit) estimates spectra on a logarithmic frequency axis, with a rigorous errors on every bin. [Documentation](https://mdovale.github.io/SpecKit/).
 
 ```bash
 pip install speckit
